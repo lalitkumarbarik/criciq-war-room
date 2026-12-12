@@ -1,0 +1,19 @@
+[project]
+name = "cricket-match-iq"
+version = "0.1.0"
+description = "CricIQ War Room: Multi-Agent Cricket Analytics, Match Intelligence & Strategic Decision-Making powered by LangGraph and Groq (openai/gpt-oss-120b)"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.41.0",
+    "langgraph>=1.0.10",
+    "langchain>=1.2.0,<2.0",
+    "langchain-core>=1.2.17",
+    "langchain-groq>=1.0,<2.0",
+    "pydantic>=2.10,<3.0",
+    "python-dotenv>=1.0.1",
+    "plotly>=5.24.0",
+    "pandas>=2.2.0",
+]
+
+[tool.uv]
+package = false
