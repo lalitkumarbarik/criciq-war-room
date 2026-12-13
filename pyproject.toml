@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "CricIQ War Room: Multi-Agent Cricket Analytics, Match Intelligence & Strategic Decision-Making powered by LangGraph and Groq (openai/gpt-oss-120b)"
 requires-python = ">=3.11"
 dependencies = [
-    "streamlit>=1.41.0",
+    "streamlit>=1.50.0",
     "langgraph>=1.0.10",
     "langchain>=1.2.0,<2.0",
     "langchain-core>=1.2.17",

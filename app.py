@@ -229,7 +229,7 @@ with st.sidebar:
 
     st.divider()
     st.markdown("#### Multi-Agent Graph Topology")
-    st.graphviz_chart(ARCHITECTURE_DOT, use_container_width=True)
+    st.graphviz_chart(ARCHITECTURE_DOT, width="stretch")
 
 
 # =====================================================================
@@ -275,7 +275,7 @@ with col_btn:
     run_clicked = st.button(
         "🚀 Run Tactical War Room",
         type="primary",
-        use_container_width=True,
+        width="stretch",
         disabled=not bool(api_key),
     )
 with col_info:
@@ -456,7 +456,7 @@ with tab_analytics:
             margin=dict(l=20, r=20, t=30, b=30),
             legend=dict(orientation="h", y=1.12),
         )
-        st.plotly_chart(fig_venue, use_container_width=True)
+        st.plotly_chart(fig_venue, width="stretch")
 
     with col_right:
         st.markdown("##### Batter Phase & Matchup Strike Rate Explorer")
@@ -488,7 +488,7 @@ with tab_analytics:
                 margin=dict(l=20, r=20, t=20, b=30),
                 legend=dict(orientation="h", y=1.15),
             )
-            st.plotly_chart(fig_bat, use_container_width=True)
+            st.plotly_chart(fig_bat, width="stretch")
 
     st.markdown("##### Bowler Economy Matrix (PP / Middle / Death)")
     bowler_rows = [
@@ -504,4 +504,4 @@ with tab_analytics:
         for p in PLAYERS.values()
         if p.get("bowling")
     ]
-    st.dataframe(pd.DataFrame(bowler_rows), use_container_width=True, hide_index=True)
+    st.dataframe(pd.DataFrame(bowler_rows), width="stretch", hide_index=True)
